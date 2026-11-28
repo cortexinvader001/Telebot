@@ -15,10 +15,10 @@ CUSTOM_TOOLS_DIR = DATA_DIR / "custom_tools"
 SKILLS_DIR = ROOT / "skills"
 AGENT_DB = DATA_DIR / "agent_memory.db"
 
-BOT_NAME = os.getenv("BOT_NAME", "Axion")
-DEV_NAME = os.getenv("DEV_NAME", "SULEIMAN")
-DEV_PORTFOLIO = os.getenv("DEV_PORTFOLIO", "https://kolawole-suleiman.onrender.com/")
-TIMEZONE = os.getenv("TIMEZONE", "Africa/Lagos")
+BOT_NAME = os.getenv("BOT_NAME", "Sagentic")
+DEV_NAME = os.getenv("DEV_NAME", "Mr Frank")
+DEV_PORTFOLIO = os.getenv("DEV_PORTFOLIO", "https://mrfrankofc.com/")
+TIMEZONE = os.getenv("TIMEZONE", "Africa/Hararw")
 
 def env_list(*names: str) -> list[str]:
     """Comma/space/newline separated values from the first set variable(s); de-duplicated, order kept."""
