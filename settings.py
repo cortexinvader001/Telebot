@@ -18,7 +18,7 @@ AGENT_DB = DATA_DIR / "agent_memory.db"
 BOT_NAME = os.getenv("BOT_NAME", "Sagentic")
 DEV_NAME = os.getenv("DEV_NAME", "Mr Frank")
 DEV_PORTFOLIO = os.getenv("DEV_PORTFOLIO", "https://mrfrankofc.com/")
-TIMEZONE = os.getenv("TIMEZONE", "Africa/Hararw")
+TIMEZONE = os.getenv("TIMEZONE", "Africa/Harare")
 
 def env_list(*names: str) -> list[str]:
     """Comma/space/newline separated values from the first set variable(s); de-duplicated, order kept."""
