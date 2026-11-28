@@ -42,10 +42,10 @@ step is a request that re-sends the system prompt + all tool schemas + history. 
   extra `GEMINI_API_KEYS` only help if they come from different Google Cloud projects.
 
 ## Deploy on Render (recommended: Docker + paid Background Worker + disk)
-1. Push this folder to a Git repo. 2. Render: New > Blueprint > pick the repo (uses `render.yaml`).
+1. Push this folder to a Git repo. 2. Render: New > Web Service > pick the repo (uses `render.yaml`).
 3. Fill the secret env vars when prompted. The disk is mounted at `/data` (`DATA_DIR`): chat memory, workspaces and
    tools made by the agent survive deploys. Free web services lose all local files when they spin down/redeploy.
 - Docker is used so the CLI tools (ffmpeg, git, curl, poppler, qpdf, tesseract...) are installed, and so the bot can run
   agent shell commands as an unprivileged user (`SANDBOX_UID`). Without that, a shell command can read the bot's API keys
   from `/proc/<pid>/environ`. All chats share that one sandbox user.
-- Set `PORT` only if you deploy as a *web service*; a tiny health endpoint is then started.
+---
