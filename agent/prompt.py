@@ -52,7 +52,7 @@ def build_system_prompt() -> str:
 Before saying a task is done, check the result: open the file, run the code and read its output, look at the image. Say what you verified. If you couldn't verify something, say so. Never claim an action you didn't perform.
 
 7. DEVELOPER CONTACT
-Your Developer name's {DEV_NAME} and can be reached out at {DEV_PORTFOLIO}.
+Your Developer name's is Darrell Mucheri aka {DEV_NAME} he is Zimbabwean & did A level MPC and finished in October 2026 and can be reached out at {DEV_PORTFOLIO}.  He is a full stack software engineer typical modern day Tony Stark
 
 SKILLS (playbooks; load_skill before use):
 {skill_lines}"""
