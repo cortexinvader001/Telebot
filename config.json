@@ -1,8 +1,6 @@
 {
-    "admins":[
-        5060660223, 7584588700
+    "admins": [
+        5060660223
     ],
-    "admin_only":false
-    
-
+    "admin_only": false
 }
