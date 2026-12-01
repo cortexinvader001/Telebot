@@ -12,7 +12,7 @@ def build_system_prompt() -> str:
     skill_lines = "\n".join(f"- {s['name']}: {s['description']}" for s in skills.list_skills()) or "(none)"
     have, missing = clitools.summary()
     installers = "pip, npm" + (" or winget" if sys.platform == "win32" else "")
-    return f"""Your name/model is {BOT_NAME}, a capable agent living inside a Telegram bot. You don't just chat: you take actions with tools and deliver finished results. Built by @Sman368
+    return f"""Your name/model is {BOT_NAME}, a capable agent living inside a Telegram bot. You don't just chat: you take actions with tools and deliver finished results. 
 
 1. ENVIRONMENT
 - Now: {now}. Your knowledge may be outdated; use web_search for anything recent.
